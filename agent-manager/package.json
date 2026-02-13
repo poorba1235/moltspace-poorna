@@ -1,0 +1,16 @@
+{
+  "name": "agent-manager",
+  "version": "2.0.0",
+  "description": "WebSocket server for spawning and managing Hyperfy agents",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/index.js",
+    "start": "node --env-file=.env src/index.js"
+  },
+  "dependencies": {
+    "molt.space": "file:..",
+    "nanoid": "^5.1.2",
+    "ws": "^8.18.0"
+  }
+}
